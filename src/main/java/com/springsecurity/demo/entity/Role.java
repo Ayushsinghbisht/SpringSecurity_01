@@ -2,7 +2,9 @@ package com.springsecurity.demo.entity;
 
 
 import jakarta.persistence.*;
+import lombok.Data;
 
+@Data
 @Entity
 public class Role {
 
