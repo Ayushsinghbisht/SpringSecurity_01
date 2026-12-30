@@ -8,17 +8,18 @@ import java.util.Set;
 
 @Data
 @Entity
+@Table(name = "app_users")
 public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
 
-    @Column(nullable = false,unique = true)
-    public String name;
+    @Column(nullable = false, unique = true)
+    private String username;
 
     @Column(nullable = false)
-    public String password;
+    private String password;
 
     @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(

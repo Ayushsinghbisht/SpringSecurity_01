@@ -1,6 +1,5 @@
 package com.springsecurity.demo.entity;
 
-
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -10,8 +9,8 @@ public class Role {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    public long id;
+    private Long id;
 
-    @Column(unique = true,nullable = false)
-    public String name;
+    @Column(unique = true, nullable = false)
+    private String name;
 }
